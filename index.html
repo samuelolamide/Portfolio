@@ -3,583 +3,459 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Samuel Olamide | Frontend Developer & AI Enthusiast</title>
-    <meta
-      name="description"
-      content="Samuel Olamide is a Computer Science student at OAU and software engineer building with JavaScript and Python, with a growing focus on AI and Machine Learning."
-    />
-    <meta
-      name="keywords"
-      content="Samuel Olamide, Oyenpemi Samuel Olamide, Software Engineer, Computer Science student, OAU, Obafemi Awolowo University, JavaScript, Python, AI, Machine Learning, Web Developer, Frontend Developer, Shopify, Webflow, WordPress, Squarespace, Portfolio, Nigeria"
-    />
-    <meta name="author" content="Samuel Olamide" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fafaf8" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#0f1115" : "#fafaf8");
+        } catch (e) {}
+      })();
+    </script>
+    <title>Samuel Olamide | Frontend Developer</title>
+    <meta name="description" content="Samuel Olamide is a Frontend Developer and Computer Science student at OAU building responsive websites, Shopify stores and business sites with HTML, CSS, JavaScript, WordPress and Squarespace." />
+
     <link rel="canonical" href="https://samuelolamide.vercel.app/" />
-    <meta
-      property="og:title"
-      content="Samuel Olamide | Frontend Developer & AI Enthusiast"
-    />
-    <meta
-      property="og:description"
-      content="Computer Science student at OAU building with JavaScript and Python, deep-diving into AI/ML."
-    />
+    <meta property="og:title" content="Samuel Olamide | Frontend Developer" />
+    <meta property="og:description" content="Samuel Olamide is a Frontend Developer and Computer Science student at OAU building responsive websites, Shopify stores and business sites with HTML, CSS, JavaScript, WordPress and Squarespace." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://samuelolamide.vercel.app/" />
-    <meta
-      property="og:image"
-      content="https://samuelolamide.vercel.app/IMG_E2267.JPG"
-    />
+    <meta property="og:image" content="https://samuelolamide.vercel.app/hero-samuel.webp" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Samuel Olamide | Frontend Developer & AI Enthusiast"
-    />
-    <meta
-      name="twitter:description"
-      content="Computer Science student at OAU building with JavaScript and Python, deep-diving into AI/ML."
-    />
-    <meta
-      name="twitter:image"
-      content="https://samuelolamide.vercel.app/IMG_E2267.JPG"
-    />
-    <meta
-      name="google-site-verification"
-      content="LwSYBPs9uKjYLtZwTWIna1oqO9pryMGZscuWn2HMeGE"
-    />
+    <meta name="twitter:title" content="Samuel Olamide | Frontend Developer" />
+    <meta name="twitter:description" content="Samuel Olamide is a Frontend Developer and Computer Science student at OAU building responsive websites, Shopify stores and business sites with HTML, CSS, JavaScript, WordPress and Squarespace." />
+    <meta name="twitter:image" content="https://samuelolamide.vercel.app/hero-samuel.webp" />
+    <meta name="author" content="Samuel Olamide" />
+    <meta name="google-site-verification" content="LwSYBPs9uKjYLtZwTWIna1oqO9pryMGZscuWn2HMeGE" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css" />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Samuel Olamide",
+  "url": "https://samuelolamide.vercel.app/",
+  "image": "https://samuelolamide.vercel.app/hero-samuel.webp",
+  "jobTitle": "Frontend Developer",
+  "email": "mailto:oyenpemisamuelolamide@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "NG"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Obafemi Awolowo University"
+  },
+  "sameAs": [
+    "https://github.com/samuelolamide",
+    "https://x.com/samuel__olamide"
+  ],
+  "knowsAbout": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Responsive Web Design",
+    "Shopify",
+    "WordPress",
+    "Squarespace",
+    "Git"
+  ]
+}
+    </script>
   </head>
   <body>
+    <!-- Skip link is only visible when focused with a keyboard -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- ===== NAV ===== -->
     <header class="site-header">
-      <nav class="pill-nav">
-        <a href="#top" class="pill-icon" aria-label="Home">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-          >
-            <path d="M3 11.5 12 4l9 7.5" />
-            <path d="M5.5 10v9a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-9" />
-            <path d="M9.5 20v-6h5v6" />
-          </svg>
+      <nav class="pill-nav" aria-label="Primary navigation">
+        <a href="#top" class="pill-icon" aria-label="Home" title="Home" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-9" /><path d="M9.5 20v-6h5v6" /></svg>
         </a>
-        <a
-          href="https://x.com/samuel__olamide"
-          class="pill-icon"
-          aria-label="X (Twitter)"
-          target="_blank"
-          rel="noopener"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-          >
-            <path d="M4 4l16 16M20 4 4 20" />
-          </svg>
+        <a href="projects.html" class="pill-icon" aria-label="Projects" title="Projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" /></svg>
         </a>
-        <a
-          href="https://github.com/samuelolamide"
-          class="pill-icon"
-          aria-label="GitHub"
-          target="_blank"
-          rel="noopener"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-          >
-            <path
-              d="M12 3a9 9 0 0 0-2.85 17.54c.45.08.6-.2.6-.43v-1.7c-2.5.55-3.03-1.05-3.03-1.05-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.38 2.11.98 2.62.75.08-.58.31-.98.57-1.21-2-.23-4.1-1-4.1-4.45 0-.98.35-1.79.92-2.42-.09-.23-.4-1.15.09-2.4 0 0 .75-.24 2.46.92a8.5 8.5 0 0 1 4.48 0c1.71-1.16 2.46-.92 2.46-.92.49 1.25.18 2.17.09 2.4.57.63.92 1.44.92 2.42 0 3.46-2.11 4.22-4.12 4.44.32.28.61.83.61 1.68v2.49c0 .24.15.52.61.43A9 9 0 0 0 12 3Z"
-            />
-          </svg>
+        <a href="services.html" class="pill-icon" aria-label="Services" title="Services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2" /><path d="M8.5 7.5V5.8A1.8 1.8 0 0 1 10.3 4h3.4a1.8 1.8 0 0 1 1.8 1.8v1.7M3 12.5h18" /></svg>
         </a>
-        <a
-          href="Samuel_Olamide_Resume.pdf"
-          class="pill-icon"
-          aria-label="CV / Resume"
-          target="_blank"
-          rel="noopener"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-          >
-            <path
-              d="M7 3h7l4 4v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-            />
-            <path d="M14 3v4h4" />
-            <path d="M9 13h6M9 16.5h6" />
-          </svg>
+        <a href="https://github.com/samuelolamide" class="pill-icon" aria-label="GitHub (opens in new tab)" title="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3a9 9 0 0 0-2.85 17.54c.45.08.6-.2.6-.43v-1.7c-2.5.55-3.03-1.05-3.03-1.05-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.38 2.11.98 2.62.75.08-.58.31-.98.57-1.21-2-.23-4.1-1-4.1-4.45 0-.98.35-1.79.92-2.42-.09-.23-.4-1.15.09-2.4 0 0 .75-.24 2.46.92a8.5 8.5 0 0 1 4.48 0c1.71-1.16 2.46-.92 2.46-.92.49 1.25.18 2.17.09 2.4.57.63.92 1.44.92 2.42 0 3.46-2.11 4.22-4.12 4.44.32.28.61.83.61 1.68v2.49c0 .24.15.52.61.43A9 9 0 0 0 12 3Z" /></svg>
         </a>
-        <span class="pill-divider"></span>
+        <button type="button" class="pill-icon theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8" /></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14.5 3a8.5 8.5 0 1 0 6.5 14 7 7 0 1 1-6.5-14Z" /></svg>
+        </button>
+        <span class="pill-divider" aria-hidden="true"></span>
         <a href="#contact" class="pill-cta">Contact</a>
       </nav>
     </header>
 
-    <!-- ===== HERO ===== -->
-    <section id="top" class="hero">
-      <div class="hero-text">
-        <h1>
-          Hey, I'm <span class="highlight">Samuel Olamide</span
-          ><span class="cursor">_</span>
-        </h1>
-        <h2 class="role">
-          Frontend Developer | Building Smart Digital Experiences
-        </h2>
+    <main id="main-content">
+      <!-- ===== HERO ===== -->
+      <section id="top" class="hero">
+        <div class="hero-text">
+          <div class="availability-badge">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Open to freelance, internships &amp; collaborations
+          </div>
+          <h1>
+            Hey, I'm <span class="highlight">Samuel Olamide</span><span class="cursor">_</span>
+          </h1>
+          <h2 class="role">Frontend Developer &amp; Computer Science Student</h2>
+          <p class="tagline">
+            I build clean, responsive websites and online stores that help brands,
+            restaurants and studios show up well online. I work with HTML, CSS and
+            JavaScript as well as platforms like Shopify, WordPress and Squarespace —
+            and I'm studying Computer Science at Obafemi Awolowo University while
+            exploring AI integration.
+          </p>
+          <div class="hero-buttons">
+            <a href="projects.html" class="btn">View my work</a>
+            <a href="Samuel_Olamide_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download CV</a>
+          </div>
+          <a href="services.html" class="hero-secondary-link">See what I can build for you &rarr;</a>
+        </div>
+        <div class="hero-image">
+          <img src="hero-samuel.webp" alt="Samuel Olamide" width="660" height="918" fetchpriority="high" />
+        </div>
+      </section>
+
+      <!-- ===== ABOUT ===== -->
+      <section id="about" class="about">
+        <p class="eyebrow">01 &middot; About</p>
+        <h2>A little about me</h2>
+        <div class="about-copy">
+          <p>
+            I'm Samuel Olamide, a Frontend Developer and Computer Science student at
+            Obafemi Awolowo University (OAU). I like turning ideas into websites that are
+            clear, responsive and genuinely useful — whether that's a custom-coded
+            interface or a store built on Shopify.
+          </p>
+          <p>
+            To me, good development starts with understanding what a person or business
+            actually needs. Alongside custom HTML, CSS and JavaScript work, I build with
+            WordPress, Squarespace and Shopify, and I'm currently exploring Python and
+            AI integration to see how websites can do more than display information.
+          </p>
+        </div>
+        <div class="about-facts">
+          <div class="fact-card">
+            <span class="fact-label">Location</span>
+            <p class="fact-value">Nigeria</p>
+          </div>
+          <div class="fact-card">
+            <span class="fact-label">Education</span>
+            <p class="fact-value">Computer Science, OAU</p>
+          </div>
+          <div class="fact-card">
+            <span class="fact-label">Core stack</span>
+            <p class="fact-value">HTML, CSS &amp; JavaScript</p>
+          </div>
+          <div class="fact-card">
+            <span class="fact-label">Platforms</span>
+            <p class="fact-value">Shopify, WordPress, Squarespace</p>
+          </div>
+        </div>
+        <div class="about-images">
+          <figure class="about-figure polaroid-1">
+            <img src="about-odfi.webp" alt="Samuel Olamide" width="640" height="800" loading="lazy" decoding="async" />
+            <figcaption><a class="caption-link" href="https://github.com/samuelolamide" target="_blank" rel="noopener">@github.com/samuelolamide</a></figcaption>
+          </figure>
+          <figure class="about-figure polaroid-2">
+            <img src="hero-samuel.webp" alt="Samuel Olamide portrait" width="640" height="800" loading="lazy" decoding="async" />
+            <figcaption><a class="caption-link" href="https://x.com/samuel__olamide" target="_blank" rel="noopener">@x.com/samuel__olamide</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== SKILLS ===== -->
+      <section id="skills" class="skills">
+        <p class="eyebrow">02 &middot; Skills</p>
+        <h2>Technologies &amp; Platforms</h2>
         <p class="tagline">
-          I build modern websites and digital experiences that help businesses
-          grow. From custom frontend development to Shopify, WordPress and
-          Squarespace solutions, I focus on creating products that solve real
-          problems. Currently studying Computer Science at Obafemi Awolowo
-          University while exploring AI integration to build even smarter web
-          experiences.
+          I choose tools based on what a project needs — custom code when flexibility
+          matters, or a proven platform when a business needs a store or site it can
+          run day to day.
         </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn">View my work</a>
-          <a
-            href="Samuel_Olamide_Resume.pdf"
-            class="btn btn-outline"
-            target="_blank"
-            rel="noopener"
-            >Download Resume</a
-          >
-        </div>
-      </div>
-      <div class="hero-image">
-        <img
-          src="hero-samuel.webp"
-          alt="Samuel Olamide"
-          width="660"
-          height="918"
-          fetchpriority="high"
-        />
-      </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section id="about" class="about">
-      <h2>A little about me</h2>
-      <p class="about-text">
-        I'm Samuel Olamide, a Frontend Developer and Computer Science student at
-        Obafemi Awolowo University (OAU), passionate about turning ideas into
-        impactful digital solutions. To me, development isn't just about writing
-        HTML, CSS or JavaScript, it's about understanding people's problems and
-        building technology that makes their work easier, faster and more
-        efficient. I build responsive websites using modern frontend
-        technologies and also create professional websites with platforms like
-        Shopify, WordPress and Squarespace for businesses that need reliable,
-        scalable online solutions. Beyond web development, I'm expanding into
-        Artificial Intelligence and automation because I believe the future of
-        websites isn't just being beautiful, it's being intelligent,
-        personalised and capable of helping businesses operate more efficiently.
-        Every project I build is another step towards becoming an engineer who
-        creates technology that genuinely improves people's lives.
-      </p>
-      <div class="about-images">
-        <figure class="about-figure polaroid-1">
-          <img
-            src="about-odfi.webp"
-            alt="Samuel Olamide"
-            width="640"
-            height="800"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>@github.com/samuelolamide</figcaption>
-        </figure>
-        <figure class="about-figure polaroid-2">
-          <img
-            src="hero-samuel.webp"
-            alt="Samuel Olamide"
-            width="640"
-            height="800"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>@x.com/samuel__olamide</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ===== SKILLS ===== -->
-    <section id="skills" class="skills">
-      <h2>Technologies & Platforms</h2>
-      <p class="tagline">
-        I choose the right tools for each project. Whether it's custom frontend
-        development or building scalable business websites with no-code
-        platforms, my goal is always the same: deliver fast, responsive and
-        user-focused solutions.
-      </p>
-      <div class="skills-marquee">
-        <div class="marquee-track">
-          <div class="skill-chip">
-            <i class="devicon-javascript-plain colored"></i
-            ><span>JavaScript</span>
-          </div>
-          <div class="skill-chip">
-            <i class="devicon-python-plain colored"></i><span>Python</span>
-          </div>
-          <div class="skill-chip">
-            <i class="devicon-html5-plain colored"></i><span>HTML</span>
-          </div>
-          <div class="skill-chip">
-            <i class="devicon-css3-plain colored"></i><span>CSS</span>
-          </div>
-          <div class="skill-chip">
-            <!-- Shopify is not in Devicon, so use its inline brand SVG -->
-            <svg
-              viewBox="0 0 24 24"
-              fill="#95BF47"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"
-              />
-            </svg>
-            <span>Shopify</span>
-          </div>
-          <div class="skill-chip">
-            <i class="devicon-wordpress-plain colored"></i
-            ><span>WordPress</span>
-          </div>
-          <!-- duplicated set so the loop is seamless — see the CSS note below -->
-          <div class="skill-chip" aria-hidden="true">
-            <i class="devicon-javascript-plain colored"></i
-            ><span>JavaScript</span>
-          </div>
-          <div class="skill-chip" aria-hidden="true">
-            <i class="devicon-python-plain colored"></i><span>Python</span>
-          </div>
-          <div class="skill-chip" aria-hidden="true">
-            <i class="devicon-html5-plain colored"></i><span>HTML</span>
-          </div>
-          <div class="skill-chip" aria-hidden="true">
-            <i class="devicon-css3-plain colored"></i><span>CSS</span>
-          </div>
-          <div class="skill-chip" aria-hidden="true">
-            <svg
-              viewBox="0 0 24 24"
-              fill="#95BF47"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"
-              />
-            </svg>
-            <span>Shopify</span>
-          </div>
-          <div class="skill-chip" aria-hidden="true">
-            <i class="devicon-wordpress-plain colored"></i
-            ><span>WordPress</span>
+        <div class="skills-marquee">
+          <div class="marquee-track">
+            <div class="skill-chip">
+              <i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span>
+            </div>
+            <div class="skill-chip">
+              <svg viewBox="0 0 24 24" fill="#95BF47" aria-hidden="true" focusable="false"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z" /></svg><span>Shopify</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-wordpress-plain colored" aria-hidden="true"></i><span>WordPress</span>
+            </div>
+            <div class="skill-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4" /><path d="M8 15.5h6.5a2 2 0 0 0 0-4h-5a2 2 0 0 1 0-4H16" stroke-linecap="round" /></svg><span>Squarespace</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span>
+            </div>
+            <div class="skill-chip">
+              <i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span>
+            </div>
+            <!-- duplicated set so the CSS loop is seamless — hidden from assistive tech -->
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#95BF47" aria-hidden="true" focusable="false"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z" /></svg><span>Shopify</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-wordpress-plain colored" aria-hidden="true"></i><span>WordPress</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4" /><path d="M8 15.5h6.5a2 2 0 0 0 0-4h-5a2 2 0 0 1 0-4H16" stroke-linecap="round" /></svg><span>Squarespace</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span>
+            </div>
+            <div class="skill-chip" aria-hidden="true">
+              <i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+        <p class="skills-note">
+          <strong>Daily tools:</strong> VS Code &middot; Chrome DevTools &middot; Git &amp; GitHub
+          &nbsp;|&nbsp; <strong>Exploring:</strong> Python, AI integration &amp; automation
+        </p>
+      </section>
 
-    <!-- ===== PROJECTS ===== -->
-    <section id="projects" class="projects">
-      <h2>Selected Projects</h2>
-      <p class="tagline">
-        Selected projects showcasing my approach to modern web development and
-        digital problem-solving.
-      </p>
-      <div class="projects-marquee">
-        <div class="marquee-track projects-track">
-          <a
-            href="https://sknmuse.com"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="project-skn.webp"
-              alt="SknMuse website preview"
-              width="640"
-              height="400"
-              decoding="async"
-            />
+      <!-- ===== PROJECTS ===== -->
+      <section id="projects" class="projects">
+        <p class="eyebrow">03 &middot; Work</p>
+        <h2>Selected Projects</h2>
+        <p class="tagline">
+          A selection of live websites and storefronts I've worked on — spanning Shopify
+          ecommerce, a Next.js food-ordering site and a multi-page architecture studio site.
+        </p>
+        <div class="projects-marquee">
+          <div class="marquee-track projects-track">
+          <a href="https://sknmuse.com" class="project-frame" target="_blank" rel="noopener">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="project-skn.webp" alt="SknMuse website preview" width="640" height="400" decoding="async" />
             <div class="frame-caption">
               <h3>SknMuse</h3>
-              <p class="project-team">
-                Luxury body care ecommerce website designed to reflect the
-                brand's identity while delivering a seamless shopping
-                experience.
-              </p>
+              <p class="project-team">Shopify · Ecommerce</p>
+              <p class="frame-desc">Luxury body care storefront on Shopify, pairing brand storytelling with clear product discovery.</p>
             </div>
           </a>
-          <a
-            href="https://oriente-nu.vercel.app/"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="project-oriente.webp"
-              alt="Oriente Grills website preview"
-              width="640"
-              height="400"
-              decoding="async"
-            />
+          <a href="https://oriente-nu.vercel.app/" class="project-frame" target="_blank" rel="noopener">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="project-oriente.webp" alt="Orente Grills website preview" width="640" height="400" decoding="async" />
             <div class="frame-caption">
-              <h3>Oriente Grills</h3>
-              <p class="project-team">
-                Restaurant website developed to help Oriente Grills attract more
-                customers and strengthen its digital presence.
-              </p>
+              <h3>Orente Grills</h3>
+              <p class="project-team">Next.js · Restaurant platform</p>
+              <p class="frame-desc">Multi-page Next.js site for a campus food brand — menu, online ordering, store hours and catering.</p>
             </div>
           </a>
-          <a
-            href="https://farsamhay-studios.vercel.app"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="farsamhay-studios.webp"
-              alt="Farsam'hay Studios website preview"
-              width="640"
-              height="400"
-              decoding="async"
-            />
+          <a href="https://farsamhay-studios.vercel.app" class="project-frame" target="_blank" rel="noopener">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="farsamhay-studios.webp" alt="Farsam'hay Studios website preview" width="640" height="400" decoding="async" />
             <div class="frame-caption">
               <h3>Farsam'hay Studios</h3>
-              <p class="project-team">
-                Architecture and 3D visualization website for a Lagos studio,
-                built to showcase its portfolio and attract project enquiries.
-              </p>
+              <p class="project-team">HTML · CSS · Vanilla JS</p>
+              <p class="frame-desc">A 21-page static site for a Lagos architecture studio, generated from shared data with Node.js.</p>
             </div>
           </a>
           <!-- duplicated set so the loop is seamless (hidden from assistive tech & keyboard) -->
-          <a
-            href="https://sknmuse.com"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-            aria-hidden="true"
-            tabindex="-1"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="project-skn.webp"
-              alt=""
-              width="640"
-              height="400"
-              decoding="async"
-            />
+          <a href="https://sknmuse.com" class="project-frame" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="project-skn.webp" alt="" width="640" height="400" decoding="async" />
             <div class="frame-caption">
               <h3>SknMuse</h3>
-              <p class="project-team">
-                Luxury body care ecommerce website designed to reflect the
-                brand's identity while delivering a seamless shopping
-                experience.
-              </p>
+              <p class="project-team">Shopify · Ecommerce</p>
+              <p class="frame-desc">Luxury body care storefront on Shopify, pairing brand storytelling with clear product discovery.</p>
             </div>
           </a>
-          <a
-            href="https://oriente-nu.vercel.app/"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-            aria-hidden="true"
-            tabindex="-1"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="project-oriente.webp"
-              alt=""
-              width="640"
-              height="400"
-              decoding="async"
-            />
+          <a href="https://oriente-nu.vercel.app/" class="project-frame" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="project-oriente.webp" alt="" width="640" height="400" decoding="async" />
             <div class="frame-caption">
-              <h3>Oriente Grills</h3>
-              <p class="project-team">
-                Restaurant website developed to help Oriente Grills attract more
-                customers and strengthen its digital presence.
-              </p>
+              <h3>Orente Grills</h3>
+              <p class="project-team">Next.js · Restaurant platform</p>
+              <p class="frame-desc">Multi-page Next.js site for a campus food brand — menu, online ordering, store hours and catering.</p>
             </div>
           </a>
-          <a
-            href="https://farsamhay-studios.vercel.app"
-            class="project-frame"
-            target="_blank"
-            rel="noopener"
-            aria-hidden="true"
-            tabindex="-1"
-          >
-            <span class="frame-dots"><i></i><i></i><i></i><i></i></span>
-            <img
-              src="farsamhay-studios.webp"
-              alt=""
-              width="640"
-              height="400"
-              decoding="async"
-            />
+          <a href="https://farsamhay-studios.vercel.app" class="project-frame" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+            <span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img src="farsamhay-studios.webp" alt="" width="640" height="400" decoding="async" />
             <div class="frame-caption">
               <h3>Farsam'hay Studios</h3>
-              <p class="project-team">
-                Architecture and 3D visualization website for a Lagos studio,
-                built to showcase its portfolio and attract project enquiries.
-              </p>
+              <p class="project-team">HTML · CSS · Vanilla JS</p>
+              <p class="frame-desc">A 21-page static site for a Lagos architecture studio, generated from shared data with Node.js.</p>
             </div>
           </a>
-        </div>
-      </div>
-      <div class="projects-cta">
-        <a href="projects.html" class="btn btn-outline">View all projects</a>
-      </div>
-    </section>
-
-    <!-- ===== VISION ===== -->
-    <section id="vision" class="vision">
-      <div class="vision-inner">
-        <h2 class="vision-heading">
-          Technology should solve problems,<br /><span class="highlight"
-            >not create them.</span
-          >
-        </h2>
-        <div class="vision-grid">
-          <div class="vision-item">
-            <span class="vision-number">01</span>
-            <h3>Problem-First Thinking</h3>
-            <p>
-              Before writing a single line of code, I focus on understanding the
-              challenge. The best software isn't the one with the most features,
-              it's the one that solves the right problem.
-            </p>
-          </div>
-          <div class="vision-item">
-            <span class="vision-number">02</span>
-            <h3>Build for Growth</h3>
-            <p>
-              Whether I'm developing with code or platforms like Shopify,
-              WordPress and Squarespace, my goal is to create websites that help
-              businesses attract customers, build trust and grow online.
-            </p>
-          </div>
-          <div class="vision-item">
-            <span class="vision-number">03</span>
-            <h3>The Future is Intelligent</h3>
-            <p>
-              I'm currently exploring Artificial Intelligence integration and
-              automation to build websites that do more than display
-              information. I want to create digital experiences that assist
-              users, automate workflows and deliver smarter business solutions.
-            </p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== CONTACT ===== -->
-    <section id="contact" class="contact">
-      <h2>Let's build something together</h2>
-      <p>Open to new opportunities and collaborations. Reach out below.</p>
-
-      <!-- Connected to EmailJS (Service ID, Template ID and Public Key are in script.js). -->
-      <form class="contact-form">
-        <div class="form-row">
-          <input
-            type="text"
-            name="name"
-            placeholder="Full Name"
-            aria-label="Full Name"
-            autocomplete="name"
-            required
-          />
-          <input
-            type="email"
-            name="email"
-            placeholder="Email Address"
-            aria-label="Email Address"
-            autocomplete="email"
-            required
-          />
+        <div class="projects-cta">
+          <a href="projects.html" class="btn">View all projects</a>
+          <a href="services.html" class="btn btn-outline">Work with me</a>
         </div>
-        <textarea
-          name="message"
-          placeholder="Write your Message"
-          aria-label="Your Message"
-          rows="5"
-          required
-        ></textarea>
-        <button type="submit" class="btn btn-submit">Send Message</button>
-      </form>
-      <p class="contact-direct">
-        Prefer email?
-        <a href="mailto:oyenpemisamuelolamide@gmail.com"
-          >oyenpemisamuelolamide@gmail.com</a
-        >
-      </p>
-    </section>
+      </section>
+
+      <!-- ===== SERVICES PREVIEW ===== -->
+      <section id="services-preview" class="services-preview">
+        <p class="eyebrow">04 &middot; Services</p>
+        <h2>How I can help</h2>
+        <p class="section-lead">
+          Whether you need a custom-coded site, an online store or a business website
+          you can update yourself, here's what I work on.
+        </p>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Custom Frontend Websites</h3>
+            <p>Hand-coded websites built with clean HTML, CSS and JavaScript — designed around your brand and your visitors.</p>
+            <a href="services.html#custom" class="service-link">Learn more &rarr;</a>
+          </article>
+          <article class="service-card">
+            <h3>Shopify &amp; Ecommerce</h3>
+            <p>Online storefronts that reflect your brand and make it straightforward for shoppers to browse and buy.</p>
+            <a href="services.html#ecommerce" class="service-link">Learn more &rarr;</a>
+          </article>
+          <article class="service-card">
+            <h3>WordPress &amp; Squarespace</h3>
+            <p>Reliable business websites on platforms your team can update and maintain without touching code.</p>
+            <a href="services.html#business" class="service-link">Learn more &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== VISION ===== -->
+      <section id="vision" class="vision">
+        <div class="vision-inner">
+          <h2 class="vision-heading">
+            Technology should solve problems,<br /><span class="highlight">not create them.</span>
+          </h2>
+          <div class="vision-grid">
+            <div class="vision-item">
+              <span class="vision-number">01</span>
+              <h3>Problem-first thinking</h3>
+              <p>
+                Before choosing tools or writing code, I try to understand what a business
+                or user actually needs. A simple site that solves the right problem beats
+                a flashy one that doesn't.
+              </p>
+            </div>
+            <div class="vision-item">
+              <span class="vision-number">02</span>
+              <h3>Built to be used</h3>
+              <p>
+                Clean layouts, readable type and smooth mobile experiences come first.
+                Whether hand-coded or built on Shopify, the goal is a site people can
+                actually use with ease.
+              </p>
+            </div>
+            <div class="vision-item">
+              <span class="vision-number">03</span>
+              <h3>Always learning</h3>
+              <p>
+                Computer Science at OAU keeps sharpening my fundamentals, and I'm exploring
+                Python and AI integration to understand how future websites can assist
+                people, not just inform them.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section id="contact" class="contact">
+        <p class="eyebrow">05 &middot; Contact</p>
+        <h2>Let's build something together</h2>
+        <p>Open to new opportunities and collaborations. Send a message below or reach me directly.</p>
+
+        <div class="contact-methods">
+          <button type="button" class="contact-chip copy-email-btn" data-email="oyenpemisamuelolamide@gmail.com">Copy email</button>
+          <a class="contact-chip" href="https://wa.me/2349164918367" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <span class="sr-only copy-status" role="status" aria-live="polite"></span>
+        </div>
+
+        <!-- Connected to EmailJS (Service ID, Template ID and Public Key are in script.js).
+             Keep input name attributes as name, email and message to match the EmailJS template. -->
+        <form class="contact-form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Full Name" aria-label="Full Name" autocomplete="name" required />
+            <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" autocomplete="email" required />
+          </div>
+          <textarea name="message" placeholder="Write your Message" aria-label="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-submit">Send Message</button>
+        </form>
+        <p class="contact-direct">
+          Prefer email?
+          <a href="mailto:oyenpemisamuelolamide@gmail.com">oyenpemisamuelolamide@gmail.com</a>
+        </p>
+      </section>
+    </main>
 
     <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
-      <p>
-        &copy; <span id="year">2026</span> Designed & Developed by Samuel
-        Olamide • Building Digital Solutions with Purpose.
-      </p>
-      <div class="socials">
-        <a
-          href="https://github.com/samuelolamide"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub</a
-        >
-        <a
-          href="https://x.com/samuel__olamide"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Twitter</a
-        >
+      <div class="footer-main">
+        <div class="footer-brand">
+          <p class="footer-name">Samuel Olamide</p>
+          <p class="footer-tagline">Frontend Developer building responsive websites and ecommerce experiences. Computer Science student at OAU.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="services.html">Services</a>
+          <a href="Samuel_Olamide_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year" data-year>2026</span> Samuel Olamide. Built with HTML, CSS &amp; JavaScript.</p>
+        <div class="socials">
+          <a href="https://github.com/samuelolamide" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/samuel__olamide" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://wa.me/2349164918367" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
       </div>
     </footer>
 
+    <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top" aria-hidden="true" tabindex="-1">&#8593;</button>
+
     <!-- ===== WHATSAPP FLOAT ===== -->
-    <a
-      href="https://wa.me/2349164918367"
-      class="whatsapp-float"
-      target="_blank"
-      rel="noopener"
-      aria-label="Chat on WhatsApp"
-    >
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path
-          d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.99A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.38c.26-.28.56-.35.75-.35h.53c.17 0 .4-.03.62.48.24.55.79 1.9.86 2.04.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"
-        />
-      </svg>
+    <a href="https://wa.me/2349164918367" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.99A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.38c.26-.28.56-.35.75-.35h.53c.17 0 .4-.03.62.48.24.55.79 1.9.86 2.04.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z" /></svg>
     </a>
+
 
     <!-- Scripts use `defer` so a slow or unreachable EmailJS CDN never blocks
          HTML parsing/rendering. script.js runs after email.min.js in order. -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
-      defer
-    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
     <script src="script.js" defer></script>
   </body>
 </html>

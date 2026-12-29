@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fafaf8" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#0f1115" : "#fafaf8");
+        } catch (e) {}
+      })();
+    </script>
+    <title>Orente Grills Case Study | Samuel Olamide</title>
+    <meta name="description" content="Case study of the Orente Grills Next.js restaurant website — menu categories, online ordering, My Orders, store locations and catering pages." />
+
+    <link rel="canonical" href="https://samuelolamide.vercel.app/case-study-orente.html" />
+    <meta property="og:title" content="Orente Grills Case Study | Samuel Olamide" />
+    <meta property="og:description" content="Case study of the Orente Grills Next.js restaurant website — menu categories, online ordering, My Orders, store locations and catering pages." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://samuelolamide.vercel.app/case-study-orente.html" />
+    <meta property="og:image" content="https://samuelolamide.vercel.app/project-oriente.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Orente Grills Case Study | Samuel Olamide" />
+    <meta name="twitter:description" content="Case study of the Orente Grills Next.js restaurant website — menu categories, online ordering, My Orders, store locations and catering pages." />
+    <meta name="twitter:image" content="https://samuelolamide.vercel.app/project-oriente.webp" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link is only visible when focused with a keyboard -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ===== NAV ===== -->
+    <header class="site-header">
+      <nav class="pill-nav" aria-label="Primary navigation">
+        <a href="./" class="pill-icon" aria-label="Home" title="Home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-9" /><path d="M9.5 20v-6h5v6" /></svg>
+        </a>
+        <a href="projects.html" class="pill-icon" aria-label="Projects" title="Projects" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" /></svg>
+        </a>
+        <a href="services.html" class="pill-icon" aria-label="Services" title="Services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2" /><path d="M8.5 7.5V5.8A1.8 1.8 0 0 1 10.3 4h3.4a1.8 1.8 0 0 1 1.8 1.8v1.7M3 12.5h18" /></svg>
+        </a>
+        <a href="https://github.com/samuelolamide" class="pill-icon" aria-label="GitHub (opens in new tab)" title="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3a9 9 0 0 0-2.85 17.54c.45.08.6-.2.6-.43v-1.7c-2.5.55-3.03-1.05-3.03-1.05-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.38 2.11.98 2.62.75.08-.58.31-.98.57-1.21-2-.23-4.1-1-4.1-4.45 0-.98.35-1.79.92-2.42-.09-.23-.4-1.15.09-2.4 0 0 .75-.24 2.46.92a8.5 8.5 0 0 1 4.48 0c1.71-1.16 2.46-.92 2.46-.92.49 1.25.18 2.17.09 2.4.57.63.92 1.44.92 2.42 0 3.46-2.11 4.22-4.12 4.44.32.28.61.83.61 1.68v2.49c0 .24.15.52.61.43A9 9 0 0 0 12 3Z" /></svg>
+        </a>
+        <button type="button" class="pill-icon theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8" /></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14.5 3a8.5 8.5 0 1 0 6.5 14 7 7 0 1 1-6.5-14Z" /></svg>
+        </button>
+        <span class="pill-divider" aria-hidden="true"></span>
+        <a href="index.html#contact" class="pill-cta">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <article class="case-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="./">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="projects.html">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Orente Grills</span>
+        </nav>
+
+        <p class="eyebrow">Restaurant platform · Next.js</p>
+        <h1>Orente Grills</h1>
+        <p class="case-summary">A multi-page Next.js website for Orente Grills, a campus food brand serving burgers, shawarma and late-night favourites — covering menu discovery, ordering, catering and store details.</p>
+
+        <div class="case-meta">
+          <div class="case-meta-item">
+            <span class="case-meta-label">Stack</span>
+            <p class="case-meta-value">Next.js · React</p>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Hosting</span>
+            <p class="case-meta-value">Vercel</p>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Project type</span>
+            <p class="case-meta-value">Restaurant & ordering website</p>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-label">Live site</span>
+            <p class="case-meta-value"><a href="https://oriente-nu.vercel.app/" target="_blank" rel="noopener">oriente-nu.vercel.app</a></p>
+          </div>
+        </div>
+
+        <div class="case-cover">
+          <img src="project-oriente.webp" alt="Orente Grills website homepage preview" width="640" height="400" fetchpriority="high" decoding="async" />
+        </div>
+
+        <section class="case-block" aria-labelledby="overview-heading">
+          <h2 id="overview-heading">Overview</h2>
+          <p>Orente Grills needed more than a single landing page: customers want to scan a menu by category, place an order, check existing orders and find out where and when to pick food up. Its live site brings those journeys together on one domain.</p>
+          <p>The site pairs an energetic brand voice ("Burgers, Shawarma — Made for the late-night grind") with a clear structure so hungry visitors can get from the homepage to a specific dish or the order page in a couple of taps.</p>
+        </section>
+
+        <section class="case-block" aria-labelledby="features-heading">
+          <h2 id="features-heading">What went into the build</h2>
+          <div class="feature-grid">
+            <div class="feature-item">
+              <h3>Category-led menu (/menu)</h3>
+              <p>Menu organized into Burgers, Shawarma, Chicken, Pizza and Cake & Sides sections with clear item photography and names.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Direct ordering path (/order)</h3>
+              <p>Repeated "Order Now" calls to action across the hero, menu cards and navigation route visitors straight into ordering.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Customer order page (/account)</h3>
+              <p>A "My Orders" page gives returning customers a dedicated place to look up their orders.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Store locations & hours (/stores)</h3>
+              <p>Location details (including Campus Plaza, Block B) and opening hours (9am – 11pm daily) are easy to find.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Catering & company pages</h3>
+              <p>Dedicated pages for Catering (/catering), Our Story (/brand), Careers (/careers), Privacy and Terms make it a complete business site.</p>
+            </div>
+            <div class="feature-item">
+              <h3>Component-driven build</h3>
+              <p>Built with Next.js and React and deployed on Vercel, keeping shared navigation, footers and menu cards consistent.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-block" aria-labelledby="stack-heading">
+          <h2 id="stack-heading">Tech &amp; tools</h2>
+          <div class="project-tags case-tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">React</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </section>
+
+        <section class="case-block" aria-labelledby="takeaway-heading">
+          <h2 id="takeaway-heading">What I took away</h2>
+          <p>A restaurant site lives or dies on scannability. People on their phones want categories, appetizing visuals and an Order button — not a long brand essay before the menu. Structuring the site around those tasks first, and only then layering in story and catering content, made the information architecture much clearer.</p>
+          <p>What I'd explore next: keeping menu items, pricing and store opening hours in one shared data source so a change updates every page that displays them.</p>
+          <div class="case-cta-row">
+            <a href="https://oriente-nu.vercel.app/" class="btn" target="_blank" rel="noopener">Visit live site &nearr;</a>
+
+            <a href="index.html#contact" class="btn btn-outline">Discuss a similar project</a>
+          </div>
+        </section>
+
+        <nav class="case-nav" aria-label="More case studies">
+          <a href="case-study-sknmuse.html" class="case-nav-link">&larr; SknMuse</a>
+          <a href="case-study-farsamhay.html" class="case-nav-link">Farsam'hay Studios &rarr;</a>
+        </nav>
+      </article>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <p class="footer-name">Samuel Olamide</p>
+          <p class="footer-tagline">Frontend Developer building responsive websites and ecommerce experiences. Computer Science student at OAU.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="services.html">Services</a>
+          <a href="Samuel_Olamide_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Samuel Olamide. Built with HTML, CSS &amp; JavaScript.</p>
+        <div class="socials">
+          <a href="https://github.com/samuelolamide" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/samuel__olamide" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://wa.me/2349164918367" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top" aria-hidden="true" tabindex="-1">&#8593;</button>
+
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a href="https://wa.me/2349164918367" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.99A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.11.11-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.38c.26-.28.56-.35.75-.35h.53c.17 0 .4-.03.62.48.24.55.79 1.9.86 2.04.07.14.11.3.02.49-.09.19-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.63-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z" /></svg>
+    </a>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
