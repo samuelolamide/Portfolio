@@ -173,8 +173,7 @@ section {
   width: 100%;
   max-width: 420px;
   aspect-ratio: 21 / 16; /* keeps the composition's proportions consistent at any width */
-  margin-top: 3rem;
-  margin-left: 0rem; /* the leftmost polaroid is flush with the container's edge */
+  margin: 3rem auto 0; /* centered inside the section without pushing past small screens */
 }
 
 .about-figure {
@@ -208,6 +207,7 @@ section {
 
 .about-figure img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: 3px;
@@ -351,11 +351,14 @@ section {
 .marquee-track {
   display: flex;
   width: max-content;
-  gap: 1rem;
+  /* spacing lives on item margin-right (below), not `gap`, so translateX(-50%)
+     lands on the exact start of the second set with no half-gap jump */
+  gap: 0;
   animation: scroll-left 14s linear infinite;
 }
 
-.skills-marquee:hover .marquee-track {
+.skills-marquee:hover .marquee-track,
+.skills-marquee:focus-within .marquee-track {
   animation-play-state: paused;
 }
 
@@ -373,6 +376,7 @@ section {
   align-items: center;
   gap: 0.5rem;
   flex-shrink: 0;
+  margin-right: 1rem;
   background: var(--color-card);
   border: 1px solid var(--color-line);
   border-radius: 999px;
@@ -381,6 +385,12 @@ section {
 
 .skill-chip i {
   font-size: 1.1rem;
+}
+
+.skill-chip svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .skill-chip img {
@@ -423,12 +433,19 @@ section {
 .projects-track {
   display: flex;
   width: max-content;
-  gap: 1.5rem;
+  gap: 0;
   animation: scroll-left 32s linear infinite;
 }
+
+.projects-marquee:hover .marquee-track,
+.projects-marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
 .project-frame {
   position: relative;
   flex-shrink: 0;
+  margin-right: 1.5rem;
   width: 300px;
   background: var(--color-card);
   border: 1px solid var(--color-line);
@@ -447,6 +464,7 @@ section {
 
 .project-frame img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: 9px;
@@ -512,6 +530,7 @@ section {
 
 .project-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
 }
@@ -540,6 +559,12 @@ section {
 
 .project-link:hover {
   color: var(--color-accent) !important;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 /* =========================================================
@@ -676,7 +701,8 @@ section {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  outline: none;
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
   border-color: var(--color-accent);
   background: var(--color-card);
 }
@@ -701,6 +727,23 @@ section {
 
 .btn-submit:hover {
   background-color: var(--color-accent);
+}
+
+.btn-submit:disabled,
+.btn-submit:disabled:hover {
+  background-color: var(--color-ink);
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.contact-direct a {
+  color: var(--color-ink);
+  text-decoration: underline;
+}
+
+.contact-direct a:hover {
+  color: var(--color-accent);
 }
 
 .site-footer {
@@ -787,6 +830,11 @@ button:focus-visible {
 
 .form-feedback.error {
   color: #d14343;
+}
+
+.form-feedback a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 /* =========================================================
