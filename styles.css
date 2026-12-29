@@ -615,7 +615,8 @@ html[data-theme="dark"] .icon-moon {
   flex-direction: column;
   background: var(--color-card);
   border: 1px solid var(--color-line);
-  border-radius: 12px;
+  border-radius: 16px;
+  padding: 10px; /* same mounted-panel inset as .project-frame on the homepage */
   overflow: hidden; /* clips the image to the card's rounded corners */
   transition:
     border-color 0.2s ease,
@@ -628,14 +629,16 @@ html[data-theme="dark"] .icon-moon {
 }
 
 .project-card img {
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  border-radius: 9px;
 }
 
 .project-card-body {
-  padding: 1.5rem;
+  padding: 1.1rem 0.65rem 0.5rem;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -1533,8 +1536,18 @@ button:focus-visible {
    19. CASE STUDY PAGES
    ========================================================= */
 .case-page {
-  padding-top: 3rem;
-  padding-bottom: var(--section-gap);
+  /* Same centered column and side spacing as every homepage section */
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem 1.5rem var(--section-gap);
+}
+
+/* Nested .case-block <section> elements must not re-apply the global
+   section max-width/padding — .case-page already provides the container. */
+.case-page section {
+  max-width: none;
+  margin: 0;
+  padding: 0;
 }
 
 .breadcrumb {
