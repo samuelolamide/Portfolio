@@ -26,7 +26,7 @@
   --font-mono: "JetBrains Mono", monospace;
 
   --max-width: 800px;
-  --section-gap: 8rem;
+  --section-gap: 4.5rem;
 }
 
 html[data-theme="dark"] {
@@ -210,60 +210,6 @@ section {
   flex-wrap: wrap;
 }
 
-.about-images {
-  position: relative;
-  width: 100%;
-  max-width: 420px;
-  aspect-ratio: 21 / 16; /* keeps the composition's proportions consistent at any width */
-  margin: 3rem auto 0; /* centered inside the section without pushing past small screens */
-}
-
-.about-figure {
-  position: absolute;
-  width: 52%; /* percentage, not px — shrinks with the container on small screens */
-  background: var(--color-card);
-  border: 1px solid var(--color-line);
-  padding: 0.6rem 0.6rem 0.85rem;
-  border-radius: 6px;
-  box-shadow: 0 16px 32px var(--color-shadow);
-  transition: transform 0.3s ease;
-}
-
-.about-figure:hover {
-  transform: rotate(0deg) scale(1.03);
-  z-index: 3;
-}
-
-.polaroid-1 {
-  top: 0;
-  left: 0;
-  transform: rotate(-7deg);
-  z-index: 1;
-}
-
-.polaroid-2 {
-  top: 16%;
-  left: 38%;
-  transform: rotate(5deg);
-  z-index: 2;
-}
-
-.about-figure img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 3px;
-  border: none;
-}
-
-.about-figure figcaption {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--color-ink);
-  text-align: center;
-  margin-top: 0.55rem;
-}
 
 /* =========================================================
    5. NAV
