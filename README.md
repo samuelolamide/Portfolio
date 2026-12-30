@@ -1,4 +1,4 @@
-# Samuel Olamide Portfolio Website
+# Oyenpemi Samuel Olamide Portfolio Website
 
 My personal portfolio, built with plain HTML, CSS and JavaScript. No frameworks and no build step are required to run it. Live at **[samuelolamide.vercel.app](https://samuelolamide.vercel.app)**.
 
@@ -78,5 +78,5 @@ Vercel is connected to the GitHub repository `samuelolamide/Portfolio`. Pushing 
 
 ## Author
 
-Samuel Olamide — Computer Science student at Obafemi Awolowo University (OAU)
+Oyenpemi Samuel Olamide — Computer Science student at Obafemi Awolowo University (OAU)
 Email: oyenpemisamuelolamide@gmail.com · GitHub: [@samuelolamide](https://github.com/samuelolamide) · X: [@samuel__olamide](https://x.com/samuel__olamide)
