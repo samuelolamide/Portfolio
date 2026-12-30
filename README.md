@@ -49,7 +49,7 @@ Portfolio/
 ├── favicon.svg / favicon.ico   Favicons
 ├── apple-touch-icon.png       Apple touch icon
 ├── *.webp                      Optimized images used by pages
-└── Samuel_Olamide_Resume.pdf   CV linked from hero and footer
+└── Oyenpemi_Samuel_Olamide_Resume.pdf   CV linked from hero and footer
 ```
 
 ## Running Locally
