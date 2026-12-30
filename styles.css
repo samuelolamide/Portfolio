@@ -1143,6 +1143,16 @@ button:focus-visible {
   font-weight: 500;
 }
 
+.fact-card-communities {
+  grid-column: span 2;
+}
+
+@media (max-width: 640px) {
+  .fact-card-communities {
+    grid-column: 1 / -1;
+  }
+}
+
 .caption-link {
   color: var(--color-ink);
   transition: color 0.2s ease;
